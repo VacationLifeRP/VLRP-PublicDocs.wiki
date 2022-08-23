@@ -1,6 +1,6 @@
 _**Getting Started**_
 Create Your Character
-Now that you’ve <pre>Server Connect<code>https://cfx.re/join/p46757</code></pre> and have connected to the server you will have the option to setup your first character. 
+Now that you’ve installed FiveM this is the server connect *https://cfx.re/join/p46757* and have connected to the server you will have the option to setup your first character. 
 
 You can have multiple characters, all with different backstories, jobs and bank accounts.
 
@@ -29,7 +29,7 @@ For the most part, you will have a positive experience playing on the RPUK serve
 
 It maybe worth becoming familiar with the process when it comes to reporting players or seeking compensation;
 
-It should be noted that any compensation request as a result of someone breaking server rules must be completed AFTER the player report has been reviewed and processed by RPUK staff.
+It should be noted that any compensation request as a result of someone breaking server rules must be completed AFTER the player report has been reviewed and processed by TLRP Staff
 *
 *Video Capture Solutions
 You do not need to record continuously as this would likely fill your hard drive up pretty quickly, however there are solutions to have a 'buffer'; that is a period of time where you are recording but only when you press a hotkey does that clip save, otherwise it is not saved. This allows you to 'clip' incidents that you may require as evidence and can then trim (if required) and upload to a video host (such as YouTube).
@@ -39,10 +39,10 @@ If you have a Nvidia GPU then you may already have the software installed throug
 
 One point to note also is that you need to enable 'Desktop Capture' within the Privacy Control settings to record FiveM. Be aware that audio from outside of the game will also be recorded as a result and if you minimize the game some
 
-[OBS Studio](https://obsproject.com/) / [StreamLabs](https://streamlabs.com/)
+OBS Studio
 Both of these are programs used to manage dynamic scenes for streaming and recording; taking inputs from games, displays, cameras, audio devices etc. Streamlabs OBS being slightly easier to use for the average streamer where as OBS Studio has some more complex features and a busier UI, generally. Both of these have the ability to record as well as stream. This requires a bit of setup to create a 'Scene' with a Game Capture or Display Capture option.
 
-What you will also need to setup Instant Replay or Replay Buffer within the software settings and assign a hotkey so that you can save the recording going back so many minutes. Information on how to set this up is available for [OBS Studio](https://www.obs.live/articles/2019/10/4/b6zieupip1h45bgewyvp6gamwube7g) and [Streamlabs](https://streamlabs.com/content-hub/post/instant-replays-in-streamlabs-obs).
+What you will also need to setup Instant Replay or Replay Buffer within the software settings and assign a hotkey so that you can save the recording going back so many minutes. Information on how to set this up is available for OBS Studio
 
 
 Remember, test that both video and audio (that is the game and your voice) are recording correctly to avoid any frustration when the clip you wanted to record hasn't worked correctly.
@@ -98,10 +98,6 @@ If it is currently enabled, try to disable it. If it is disabled, try to enable 
 Vehicles Issues
 Unlocking Cars
 Sometimes the Vehicle will 'Unlock' but you are still unable to enter it. Try the following: Toggle between 'Locked' and 'Unlocked' Slowly waiting around 5 seconds between each press.
-
-Missing Cars
-If you have lost your vehicle (not returned it to a garage) then you can retrieve it at the Civillian Impound Lot or Police Impound Lot marked on the map. It could either have been picked up by your insurance or have been impounded by the Police. If you are still unable to locate your vehicle post a single message on [Discord](https://discord.com/invite/roleplay) in #help, stating that you have lost your vehicle on FiveM, with the vehicle plate if possible. If you don't have it, your character name will be required.
-
 
 Police Impound & Insurance Recovery
 Falling Through The Ground
