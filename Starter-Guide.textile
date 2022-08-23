@@ -1,6 +1,6 @@
 _**Getting Started**_
 Create Your Character
-Now that you’ve installed FiveM this is the server connect *https://cfx.re/join/p46757* and have connected to the server you will have the option to setup your first character. 
+Now that you’ve installed FiveM this is the server connect *https://cfx.re/join/p46757* once you have connected to the server you will have the option to setup your first character. 
 
 You can have multiple characters, all with different backstories, jobs and bank accounts.
 
