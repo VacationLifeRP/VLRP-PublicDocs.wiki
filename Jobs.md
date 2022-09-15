@@ -1,5 +1,5 @@
-Mechanics Guide------------------
-## Performance Items
+## Mechanics Guide
+- **Performance Items**
 
 - These all work very similarly
 - Stand next to the vehicle and use these items.
@@ -30,7 +30,7 @@ Mechanics Guide------------------
 - headlights - "Xenon Headlights"
 ```
 ------------------
-## Cosmetic Items
+- **Cosmetic Items**
 
 - These all work very similarly
 - Stand next to or get in the vehicle and use these items, if options are available for the car this will bring up a menu that shows a list of possible cosmetics
@@ -57,7 +57,7 @@ Mechanics Guide------------------
 ```
 
 ------------------
-## Mechanic Items
+- **Mechanic Items**
 
 - This is the list of rest of the items that come with this script
 ```
@@ -71,7 +71,7 @@ Mechanics Guide------------------
 ```
 
 ------------------
-## Toolbox / Check_tunes.lua
+- **Toolbox**
 
 - This is all about the item "toolbox" this item
 - The toolbox is only usable by mechanics, if `Config.RequiresJob` is enabled
@@ -83,7 +83,7 @@ Mechanics Guide------------------
 - At the bottom of this menu is a quick shortcut to what is displayed by the `/checkmods` command, which displays a simple list of all possible cosmetic mods that can applied to the current vehicle
 
 ------------------
-## Mechanic_Tools / repair.lua
+- **Mechanic Tools**
 
 - This menu is activated by the item "mechanic_tools"
 - Note: It tires to get all the information BEFORE the progressbars so if you don't get any animations, theres an error.
@@ -96,7 +96,7 @@ Mechanics Guide------------------
 	- If you don't use it, only Engine and Body will be available to repair
 
 ------------------
-## Nitrous / nos.lua
+- **Nitrous**
 
 - Nitrous relies on three columns in the database `player_vehicles`
 	- `hasnitro` - Wether the vehicle has Nitrous in or not
@@ -127,7 +127,7 @@ Mechanics Guide------------------
 { xOffset, yOffset, zOffset, xRotation, yRotation, zRotation },
 ```
 ------------------
-## manualrepair.lua / Non-Mechanic repair benches
+- **Non-Mechanic repair benches**
 
 - This file creates repair benches that can **ONLY** be used when there isn't any mechanics on duty.
 - The benches are added to set locations at the top of this file
@@ -146,7 +146,7 @@ Mechanics Guide------------------
 	- Removing this file seems to fix it.
 
 ------------------
-## police.lua / Emergency Repair Benches
+- **Emergency Repair Benches**
 
 - This file creates repair/customisation benches for police
 	- These are intended to be for Police/EMS players, but other job roles can be added easily
@@ -157,7 +157,7 @@ Mechanics Guide------------------
 	- At that point if I added more/all options it would just be another version of `qb-customs`
 
 ------------------
-## preview.lua - `/preview`
+ **`/preview`**
 
 - The preview system is shown by typing `/preview`
 	- This system locks the vehicle in place
@@ -170,3 +170,7 @@ Mechanics Guide------------------
 	- `Config.PreviewPhone = true` will attempt to use the set phone system to send the player a phone email with the list
 	- `Config.PreviewPhone = false` will spawn a item `mechboard` which when used will show the list of changes on screen
 - Note: Spawning the `mechboard` item, trying to use it and then asking me why it's telling you not to spawn it shows you haven't read this-
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------------------------------------------------------------------------
